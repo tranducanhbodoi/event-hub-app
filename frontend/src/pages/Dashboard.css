@@ -1,0 +1,120 @@
+/* Dashboard.css */
+:root {
+  --mancity-blue: #6CABDD; /* Màu xanh Man City */
+  --mancity-navy: #1C2C5B;
+  --bg-light: #f8f9fa;
+  --text-main: #334155;
+  --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dashboard-container {
+  max-width: 992px; /* Giới hạn theo yêu cầu của bạn */
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* --- STYLE CHO FORM THÊM SỰ KIỆN --- */
+.event-form-card {
+  border: none;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 10px 25px rgba(108, 171, 221, 0.1);
+  overflow: hidden;
+  margin-bottom: 40px;
+}
+
+.event-form-card .card-title {
+  font-weight: 700;
+  color: var(--mancity-navy);
+  letter-spacing: -0.5px;
+}
+
+.form-label {
+  color: #64748b;
+  margin-bottom: 6px;
+}
+
+.form-control, .form-select {
+  border: 1.5px solid #e2e8f0 !important;
+  border-radius: 12px !important;
+  padding: 10px 15px !important;
+  transition: var(--transition);
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--mancity-blue) !important;
+  box-shadow: 0 0 0 4px rgba(108, 171, 221, 0.15) !important;
+}
+
+/* --- STYLE CHO DANH SÁCH SỰ KIỆN --- */
+.event-item-card {
+  border: none !important;
+  border-left: 6px solid var(--mancity-blue) !important; /* Dải màu bên trái */
+  border-radius: 16px !important;
+  background: #fff;
+  transition: var(--transition);
+  margin-bottom: 15px;
+}
+
+.event-item-card:hover {
+  transform: translateX(8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.event-title {
+  color: var(--mancity-navy);
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+/* Tinh chỉnh các Badge */
+.badge {
+  font-weight: 600 !important;
+  padding: 6px 12px !important;
+  border-radius: 8px !important;
+  text-transform: capitalize;
+}
+
+.badge-category {
+  background-color: #f1f5f9 !important;
+  color: #475569 !important;
+}
+
+/* --- NÚT BẤM (BUTTONS) --- */
+.btn-primary {
+  background-color: var(--mancity-blue) !important;
+  border: none !important;
+  border-radius: 12px !important;
+  font-weight: 700 !important;
+  padding: 12px 24px !important;
+  box-shadow: 0 4px 12px rgba(108, 171, 221, 0.3);
+}
+
+.btn-primary:hover {
+  background-color: #5ba0cc !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(108, 171, 221, 0.4);
+}
+
+.btn-action {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50% !important;
+  transition: var(--transition);
+}
+
+/* --- TÌM KIẾM & LỌC --- */
+.filter-section .input-group-text {
+  border: 1.5px solid #e2e8f0;
+  border-right: none;
+  background: white;
+  border-radius: 12px 0 0 12px;
+  color: var(--mancity-blue);
+}
+
+.filter-section .form-control, .filter-section .form-select {
+  border-radius: 0 12px 12px 0 !important;
+}
